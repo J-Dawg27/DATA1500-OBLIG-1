@@ -5,7 +5,7 @@ import java.io.FileNotFoundException;
 
 // 1. Definere en klasse for data fra en datafil om studenter basert på strukturen i data (se oppgavetekst i README.md)
 // Velg egnede typer for felt i filen med studentinfo, f.eks. første felt kan være en int, siden den representerer id
-// eller studentnummer. Andre felt, som representerer navn til studenten, kan være en String, for eksempel, osv.
+// eller studentnummer. Andre felt, som representerer navn til studenten, kan være en String, for eksempel, osv. ...
 class Student {
     // Skriv kode her ...
 
